@@ -19,7 +19,8 @@ The current file structure for this project is as follows:
   - 📁 helpers - some functions to be used across the applications to help and assist.
   - 📁 modules - all the big features, divided into their own folders.
     - 📁 player - let's walk through video player page as an example.
-      - 📁 subcomponents - all the pieces that player uses to render properly.
+      - 📁 subcomponents 
+        - all the pieces that player uses to render properly.
       - `action.js` - all the action constants, creators, and thunk actions used in redux
       - `component.js' - the main React component for this module. 
       - `index.js` - the container file for this module. This file is imported into routes.
